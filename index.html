@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToolVerse AI | Discover Premium AI Tools & Free Online Utilities</title>
+    <meta name="description" content="Explore ToolVerse AI, your ultimate directory for the best AI tools, free online utilities like word counters and generators, and tech tutorials to boost your productivity.">
+    <meta name="keywords" content="AI tools, free online tools, word counter, password generator, ChatGPT tips, productivity apps, tech tutorials">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="ToolVerse AI | Premium AI Tools & Utilities">
+    <meta property="og:description" content="Discover the best AI tools and free online utilities to boost your productivity.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://toolverse.ai">
+    
+    <!-- Canonical URL (Placeholder) -->
+    <link rel="canonical" href="https://toolverse.ai">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                        },
+                        secondary: {
+                            500: '#a855f7',
+                            600: '#9333ea',
+                        }
+                    },
+                    animation: {
+                        'gradient-x': 'gradient-x 15s ease infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        'gradient-x': {
+                            '0%, 100%': {
+                                'background-size': '200% 200%',
+                                'background-position': 'left center'
+                            },
+                            '50%': {
+                                'background-size': '200% 200%',
+                                'background-position': 'right center'
+                            },
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <style>
+        /* Base styles */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Gradient Text Utility */
+        .text-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #9333ea 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* AdSense Placeholder Styling */
+        .ad-placeholder {
+            background-color: #f1f5f9;
+            border: 1px dashed #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin: 2rem 0;
+            border-radius: 0.5rem;
+        }
+        .dark .ad-placeholder {
+            background-color: #1e293b;
+            border-color: #334155;
+            color: #94a3b8;
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        .dark .glass {
+            background: rgba(15, 23, 42, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Reading Progress Bar */
+        #reading-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 4px;
+            background: linear-gradient(90deg, #4f46e5, #9333ea);
+            z-index: 1000;
+            transition: width 0.1s ease;
+        }
+
+        /* Hide sections initially */
+        .page-view {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .page-view.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c7c7cc;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a1a1aa;
+        }
+    </style>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ToolVerse AI",
+      "url": "https://toolverse.ai",
+      "description": "Premium directory for AI tools and free online utilities.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://toolverse.ai/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans transition-colors duration-300 dark:bg-slate-900 dark:text-slate-100 selection:bg-primary-500 selection:text-white">
+
+    <!-- Reading Progress Bar (Visible only on articles) -->
+    <div id="reading-progress" class="hidden"></div>
+
+    <!-- Navigation -->
+    <header class="fixed w-full top-0 z-50 glass transition-all duration-300 border-b border-slate-200 dark:border-slate-800" id="header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="navigateTo('home-view')">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-600 to-secondary-600 flex items-center justify-center text-white font-heading font-bold text-xl mr-3 shadow-lg">
+                        T
+                    </div>
+                    <span class="font-heading font-bold text-2xl tracking-tight text-slate-900 dark:text-white">
+                        ToolVerse <span class="text-gradient">AI</span>
+                    </span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#" onclick="navigateTo('home-view')" class="text-sm font-medium text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors">Home</a>
+                    
+                    <!-- Dropdown: AI Tools -->
+                    <div class="relative group">
+                        <button class="text-sm font-medium text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors flex items-center gap-1">
+                            AI Directory <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-slate-100 dark:border-slate-700 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left scale-95 group-hover:scale-100">
+                            <div class="py-2">
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700">Best AI Tools</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700">AI for Business</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700">Image Generators</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700">Coding Tools</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dropdown: Free Tools -->
+                    <div class="relative group">
+                        <button class="text-sm font-medium text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors flex items-center gap-1">
+                            Free Tools <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-slate-100 dark:border-slate-700 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left scale-95 group-hover:scale-100">
+                            <div class="py-2">
+                                <a href="#" onclick="navigateTo('tool-view')" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700"><i class="fa-solid fa-calculator w-5"></i> Word Counter</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700"><i class="fa-solid fa-key w-5"></i> Password Generator</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700"><i class="fa-solid fa-qrcode w-5"></i> QR Generator</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-primary-600 dark:text-slate-300 dark:hover:bg-slate-700"><i class="fa-solid fa-code w-5"></i> JSON Formatter</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" onclick="navigateTo('article-view')" class="text-sm font-medium text-slate-600 hover:text-primary-600 dark:text-slate-300 dark:hover:text-primary-400 transition-colors">Blog</a>
+                </nav>
+
+                <!-- Right Actions -->
+                <div class="flex items-center gap-4">
+                    <!-- Search Icon (Desktop) -->
+                    <button class="hidden md:flex text-slate-500 hover:text-primary-600 dark:text-slate-400 dark:hover:text-white transition-colors">
+                        <i class="fa-solid fa-search text-lg"></i>
+                    </button>
+                    
+                    <!-- Dark Mode Toggle -->
+                    <button id="theme-toggle" class="text-slate-500 hover:text-primary-600 dark:text-slate-400 dark:hover:text-white transition-colors p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+                        <i id="theme-icon" class="fa-solid fa-moon text-lg"></i>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" class="md:hidden text-slate-900 dark:text-white p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <div class="py-3 px-3">
+                    <div class="relative">
+                        <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400"></i>
+                        <input type="text" placeholder="Search tools, AI, articles..." class="w-full bg-slate-100 dark:bg-slate-800 border-none rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-2 focus:ring-primary-500 dark:text-white outline-none">
+                    </div>
+                </div>
+                <a href="#" onclick="navigateTo('home-view')" class="block px-3 py-2 rounded-md text-base font-medium text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800">Home</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800">AI Tools</a>
+                <a href="#" onclick="navigateTo('tool-view')" class="block px-3 py-2 rounded-md text-base font-medium text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800">Free Utilities</a>
+                <a href="#" onclick="navigateTo('article-view')" class="block px-3 py-2 rounded-md text-base font-medium text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800">Blog & Tutorials</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="pt-20 min-h-screen">
+
+        <!-- ========================================== -->
+        <!-- VIEW 1: HOMEPAGE                           -->
+        <!-- ========================================== -->
+        <div id="home-view" class="page-view active">
+            
+            <!-- Hero Section -->
+            <section class="relative overflow-hidden bg-white dark:bg-slate-900 pt-16 pb-24 lg:pt-32 lg:pb-32">
+                <!-- Background decorative blobs -->
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[500px] opacity-30 dark:opacity-20 pointer-events-none">
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary-400 to-secondary-500 rounded-full blur-3xl animate-gradient-x mix-blend-multiply dark:mix-blend-screen"></div>
+                </div>
+
+                <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+                    <span class="inline-block py-1 px-3 rounded-full bg-primary-50 text-primary-600 dark:bg-primary-900/30 dark:text-primary-400 text-sm font-semibold mb-6 border border-primary-100 dark:border-primary-800">
+                        🚀 Over 1,000+ Tools Indexed
+                    </span>
+                    <h1 class="font-heading text-5xl md:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-6 leading-tight">
+                        Supercharge Your Workflow <br class="hidden md:block"> with <span class="text-gradient">AI & Smart Utilities</span>
+                    </h1>
+                    <p class="mt-4 text-lg md:text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto mb-10">
+                        Discover the best AI tools, read in-depth reviews, and use our suite of free online utilities designed for creators, developers, and businesses.
+                    </p>
+                    
+                    <!-- Search Bar -->
+                    <div class="max-w-2xl mx-auto relative group">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                            <i class="fa-solid fa-search text-slate-400 text-lg group-focus-within:text-primary-500 transition-colors"></i>
+                        </div>
+                        <input type="text" class="block w-full pl-12 pr-32 py-5 rounded-2xl border-0 ring-1 ring-inset ring-slate-200 dark:ring-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-xl placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-primary-600 sm:text-lg sm:leading-6 transition-all" placeholder="Search for 'ChatGPT alternatives' or 'Word Counter'...">
+                        <div class="absolute inset-y-0 right-2 flex items-center">
+                            <button class="bg-primary-600 hover:bg-primary-700 text-white font-semibold py-2.5 px-6 rounded-xl shadow-md transition-colors">
+                                Search
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Popular Tags -->
+                    <div class="mt-6 flex flex-wrap justify-center gap-2 text-sm">
+                        <span class="text-slate-500 dark:text-slate-400 font-medium">Trending:</span>
+                        <a href="#" class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-primary-500 hover:text-primary-600 transition-colors">Video Generators</a>
+                        <a href="#" class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-primary-500 hover:text-primary-600 transition-colors">SEO Tools</a>
+                        <a href="#" class="px-3 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-primary-500 hover:text-primary-600 transition-colors">Password Generator</a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- AdSense Header Placement -->
+                <div class="ad-placeholder h-[90px] w-full max-w-[728px] mx-auto">
+                    Header AdSense Placement (728x90)
+                </div>
+
+                <!-- Featured Free Utilities -->
+                <section class="py-16">
+                    <div class="flex justify-between items-end mb-10">
+                        <div>
+                            <h2 class="font-heading text-3xl font-bold text-slate-900 dark:text-white">Free Online Utilities</h2>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">No sign-up required. Fast, secure, and run in your browser.</p>
+                        </div>
+                        <a href="#" class="hidden sm:inline-flex items-center gap-2 text-primary-600 font-medium hover:text-primary-700">View All <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Utility Card 1 -->
+                        <div onclick="navigateTo('tool-view')" class="cursor-pointer bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-lg bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400 mb-4 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-file-word text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white mb-2">Word & Char Counter</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm">Analyze your text instantly. Count words, characters, sentences, and reading time.</p>
+                        </div>
+
+                        <!-- Utility Card 2 -->
+                        <div class="cursor-pointer bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-lg bg-purple-50 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 dark:text-purple-400 mb-4 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-shield-halved text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white mb-2">Password Generator</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm">Create strong, secure, and random passwords to protect your online accounts.</p>
+                        </div>
+
+                        <!-- Utility Card 3 -->
+                        <div class="cursor-pointer bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-lg bg-emerald-50 dark:bg-emerald-900/30 flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-qrcode text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white mb-2">QR Code Generator</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm">Easily create custom QR codes for URLs, text, Wi-Fi, and contact information.</p>
+                        </div>
+
+                        <!-- Utility Card 4 -->
+                        <div class="cursor-pointer bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                            <div class="w-12 h-12 rounded-lg bg-orange-50 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 dark:text-orange-400 mb-4 group-hover:bg-orange-600 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-code text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white mb-2">JSON Formatter</h3>
+                            <p class="text-slate-600 dark:text-slate-400 text-sm">Beautify, validate, and minify your JSON data directly in your browser.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Trending AI Tools -->
+                <section class="py-16 border-t border-slate-200 dark:border-slate-800">
+                    <div class="text-center mb-12">
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-4">Trending AI Directory</h2>
+                        <p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Discover the most popular artificial intelligence tools curated and reviewed by our experts.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- AI Tool Card -->
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-100 dark:border-slate-700 flex flex-col h-full">
+                            <div class="h-48 bg-slate-200 dark:bg-slate-700 relative">
+                                <!-- Placeholder Image -->
+                                <div class="absolute inset-0 flex items-center justify-center text-slate-400">
+                                    <i class="fa-regular fa-image text-4xl"></i>
+                                </div>
+                                <div class="absolute top-4 right-4 bg-white dark:bg-slate-900 px-2 py-1 rounded text-xs font-bold text-slate-700 dark:text-slate-300 shadow">
+                                    <i class="fa-solid fa-star text-yellow-400 mr-1"></i> 4.9
+                                </div>
+                            </div>
+                            <div class="p-6 flex-grow flex flex-col">
+                                <div class="flex justify-between items-start mb-2">
+                                    <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white">Midjourney V6</h3>
+                                    <span class="bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300 text-xs font-medium px-2.5 py-0.5 rounded-full">Image Gen</span>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow">Generate hyper-realistic images from text prompts with the latest iteration of this powerful AI model.</p>
+                                <div class="mt-auto border-t border-slate-100 dark:border-slate-700 pt-4 flex justify-between items-center">
+                                    <span class="text-sm font-medium text-slate-500">Freemium</span>
+                                    <button class="text-primary-600 font-medium text-sm hover:text-primary-700 dark:text-primary-400">Read Review <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AI Tool Card 2 -->
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-100 dark:border-slate-700 flex flex-col h-full">
+                            <div class="h-48 bg-slate-200 dark:bg-slate-700 relative">
+                                <div class="absolute inset-0 flex items-center justify-center text-slate-400">
+                                    <i class="fa-regular fa-image text-4xl"></i>
+                                </div>
+                            </div>
+                            <div class="p-6 flex-grow flex flex-col">
+                                <div class="flex justify-between items-start mb-2">
+                                    <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white">Claude 3 Opus</h3>
+                                    <span class="bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300 text-xs font-medium px-2.5 py-0.5 rounded-full">Chatbot</span>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow">Anthropic's most capable model, excelling at complex tasks, coding, and nuanced reasoning.</p>
+                                <div class="mt-auto border-t border-slate-100 dark:border-slate-700 pt-4 flex justify-between items-center">
+                                    <span class="text-sm font-medium text-slate-500">Paid</span>
+                                    <button class="text-primary-600 font-medium text-sm hover:text-primary-700 dark:text-primary-400">Read Review <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AI Tool Card 3 -->
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md border border-slate-100 dark:border-slate-700 flex flex-col h-full">
+                            <div class="h-48 bg-slate-200 dark:bg-slate-700 relative">
+                                <div class="absolute inset-0 flex items-center justify-center text-slate-400">
+                                    <i class="fa-regular fa-image text-4xl"></i>
+                                </div>
+                            </div>
+                            <div class="p-6 flex-grow flex flex-col">
+                                <div class="flex justify-between items-start mb-2">
+                                    <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white">Synthesia</h3>
+                                    <span class="bg-pink-100 text-pink-800 dark:bg-pink-900/50 dark:text-pink-300 text-xs font-medium px-2.5 py-0.5 rounded-full">Video Gen</span>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow">Create professional videos with AI avatars and voiceovers simply by typing text.</p>
+                                <div class="mt-auto border-t border-slate-100 dark:border-slate-700 pt-4 flex justify-between items-center">
+                                    <span class="text-sm font-medium text-slate-500">Paid Trial</span>
+                                    <button class="text-primary-600 font-medium text-sm hover:text-primary-700 dark:text-primary-400">Read Review <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- AdSense In-Content Placement -->
+                <div class="ad-placeholder h-[250px] w-full max-w-[970px] mx-auto">
+                    In-Content AdSense Placement (Responsive)
+                </div>
+
+                <!-- Latest Articles / Blog -->
+                <section class="py-16">
+                    <div class="flex justify-between items-end mb-10">
+                        <div>
+                            <h2 class="font-heading text-3xl font-bold text-slate-900 dark:text-white">Latest Tutorials & Guides</h2>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">Learn how to maximize your productivity with our comprehensive guides.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Article Card -->
+                        <article class="flex flex-col sm:flex-row gap-6 bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow cursor-pointer" onclick="navigateTo('article-view')">
+                            <div class="sm:w-1/3 h-48 sm:h-auto rounded-xl bg-slate-200 dark:bg-slate-700 relative overflow-hidden flex-shrink-0">
+                                <!-- Image placeholder -->
+                                <div class="absolute inset-0 bg-gradient-to-tr from-blue-500 to-purple-600 opacity-80"></div>
+                                <div class="absolute inset-0 flex items-center justify-center text-white font-bold text-xl">SEO Guide</div>
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="text-sm font-semibold text-primary-600 dark:text-primary-400 uppercase tracking-wider">Tutorial</span>
+                                    <span class="text-sm text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 8 min read</span>
+                                </div>
+                                <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white mb-2 leading-tight hover:text-primary-600 transition-colors">How to Use AI for Advanced SEO Keyword Research in 2024</h3>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2">Discover step-by-step methods to leverage tools like ChatGPT and Claude to uncover hidden, low-competition keywords for your blog.</p>
+                            </div>
+                        </article>
+
+                        <!-- Article Card 2 -->
+                        <article class="flex flex-col sm:flex-row gap-6 bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="sm:w-1/3 h-48 sm:h-auto rounded-xl bg-slate-200 dark:bg-slate-700 relative overflow-hidden flex-shrink-0">
+                                <div class="absolute inset-0 bg-gradient-to-tr from-emerald-500 to-teal-600 opacity-80"></div>
+                                <div class="absolute inset-0 flex items-center justify-center text-white font-bold text-xl">Comparison</div>
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="text-sm font-semibold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Review</span>
+                                    <span class="text-sm text-slate-500"><i class="fa-regular fa-clock mr-1"></i> 12 min read</span>
+                                </div>
+                                <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white mb-2 leading-tight hover:text-primary-600 transition-colors">ChatGPT Plus vs. Claude Pro: Which Subscription is Worth It?</h3>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2">An in-depth comparison of the top two AI chatbots, analyzing features, limits, coding abilities, and creative writing outputs.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Newsletter -->
+                <section class="py-16">
+                    <div class="bg-gradient-to-br from-primary-600 to-secondary-700 rounded-3xl p-8 md:p-16 text-center shadow-2xl relative overflow-hidden">
+                        <!-- Decorative bg -->
+                        <div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 rounded-full bg-white opacity-10 blur-2xl"></div>
+                        <div class="absolute bottom-0 left-0 -ml-16 -mb-16 w-48 h-48 rounded-full bg-white opacity-10 blur-2xl"></div>
+                        
+                        <div class="relative z-10">
+                            <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mb-4">Join 50,000+ AI Enthusiasts</h2>
+                            <p class="text-primary-100 mb-8 max-w-2xl mx-auto text-lg">Get a weekly summary of the best new AI tools, prompts, and tutorials delivered straight to your inbox. No spam.</p>
+                            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                                <input type="email" placeholder="Enter your email address" required class="flex-grow px-5 py-3 rounded-xl border-0 focus:ring-2 focus:ring-white outline-none text-slate-900 shadow-inner">
+                                <button type="submit" class="bg-slate-900 text-white font-semibold px-6 py-3 rounded-xl hover:bg-slate-800 transition-colors shadow-lg whitespace-nowrap">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- VIEW 2: TOOL DEMO (Word Counter)           -->
+        <!-- ========================================== -->
+        <div id="tool-view" class="page-view">
+            
+            <!-- Breadcrumbs -->
+            <div class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 py-3">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <nav class="flex text-sm text-slate-500 dark:text-slate-400" aria-label="Breadcrumb">
+                        <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                            <li class="inline-flex items-center">
+                                <a href="#" onclick="navigateTo('home-view')" class="hover:text-primary-600">Home</a>
+                            </li>
+                            <li>
+                                <div class="flex items-center">
+                                    <i class="fa-solid fa-chevron-right text-[10px] mx-2"></i>
+                                    <a href="#" class="hover:text-primary-600">Free Utilities</a>
+                                </div>
+                            </li>
+                            <li aria-current="page">
+                                <div class="flex items-center">
+                                    <i class="fa-solid fa-chevron-right text-[10px] mx-2"></i>
+                                    <span class="text-slate-800 dark:text-slate-200 font-medium">Word Counter</span>
+                                </div>
+                            </li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+                
+                <div class="text-center max-w-3xl mx-auto mb-10">
+                    <h1 class="font-heading text-4xl font-extrabold text-slate-900 dark:text-white mb-4">Free Online Word Counter</h1>
+                    <p class="text-lg text-slate-600 dark:text-slate-400">Instantly count words, characters, sentences, and estimate reading time. Perfect for essays, SEO meta tags, and tweets.</p>
+                </div>
+
+                <!-- AdSense Leaderboard -->
+                <div class="ad-placeholder h-[90px] w-full max-w-[728px] mx-auto mb-8">
+                    AdSense (728x90)
+                </div>
+
+                <!-- Tool Interface -->
+                <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Left sidebar (Stats) -->
+                    <div class="lg:col-span-1 space-y-4">
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700">
+                            <div class="text-sm font-medium text-slate-500 uppercase tracking-wide mb-1">Words</div>
+                            <div class="text-4xl font-heading font-bold text-primary-600 dark:text-primary-400" id="stat-words">0</div>
+                        </div>
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700">
+                            <div class="text-sm font-medium text-slate-500 uppercase tracking-wide mb-1">Characters</div>
+                            <div class="text-3xl font-heading font-bold text-slate-900 dark:text-white" id="stat-chars">0</div>
+                            <div class="text-xs text-slate-400 mt-1" id="stat-chars-nospace">0 without spaces</div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700">
+                                <div class="text-xs font-medium text-slate-500 uppercase mb-1">Sentences</div>
+                                <div class="text-xl font-bold text-slate-900 dark:text-white" id="stat-sentences">0</div>
+                            </div>
+                            <div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700">
+                                <div class="text-xs font-medium text-slate-500 uppercase mb-1">Paragraphs</div>
+                                <div class="text-xl font-bold text-slate-900 dark:text-white" id="stat-paragraphs">0</div>
+                            </div>
+                        </div>
+                        <div class="bg-blue-50 dark:bg-slate-800 p-4 rounded-xl border border-blue-100 dark:border-slate-700 text-center">
+                            <div class="text-sm text-slate-600 dark:text-slate-400"><i class="fa-regular fa-clock mr-1"></i> Reading Time</div>
+                            <div class="font-semibold text-blue-700 dark:text-blue-400" id="stat-reading-time">0 min</div>
+                        </div>
+                        
+                        <!-- Sidebar Ad -->
+                        <div class="ad-placeholder h-[250px] w-full mt-4">
+                            Sidebar Ad (300x250)
+                        </div>
+                    </div>
+
+                    <!-- Main Text Area -->
+                    <div class="lg:col-span-3">
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden flex flex-col h-[600px]">
+                            <!-- Toolbar -->
+                            <div class="bg-slate-50 dark:bg-slate-900/50 border-b border-slate-200 dark:border-slate-700 p-3 flex justify-between items-center">
+                                <div class="flex gap-2">
+                                    <button class="px-3 py-1.5 text-sm bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded hover:bg-slate-50 dark:hover:bg-slate-600 transition-colors shadow-sm" onclick="document.getElementById('text-input').value=''; updateCounter();"><i class="fa-solid fa-trash-can mr-1 text-slate-400"></i> Clear</button>
+                                    <button class="px-3 py-1.5 text-sm bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded hover:bg-slate-50 dark:hover:bg-slate-600 transition-colors shadow-sm" onclick="copyText()"><i class="fa-regular fa-copy mr-1 text-slate-400"></i> Copy</button>
+                                </div>
+                                <div class="flex items-center gap-4 text-sm text-slate-500">
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="checkbox" class="rounded text-primary-600 focus:ring-primary-500 bg-white border-slate-300 dark:border-slate-600 dark:bg-slate-700"> Auto-save
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Input -->
+                            <textarea id="text-input" class="w-full flex-grow p-6 bg-transparent border-none resize-none focus:ring-0 text-slate-800 dark:text-slate-100 text-lg leading-relaxed outline-none" placeholder="Type or paste your text here to begin analyzing..."></textarea>
+                        </div>
+
+                        <!-- SEO Content regarding the tool -->
+                        <article class="mt-12 prose dark:prose-invert max-w-none">
+                            <h2 class="font-heading text-2xl font-bold">Why Use a Word Counter?</h2>
+                            <p>Whether you are a student writing an essay with strict word limits, a copywriter crafting SEO-optimized meta descriptions (usually around 160 characters), or a social media manager composing the perfect tweet (280 characters), a reliable text analyzer is essential.</p>
+                            <h3 class="font-heading text-xl font-bold mt-6">How does this tool work?</h3>
+                            <p>This utility runs entirely in your browser using JavaScript. No data is sent to our servers, ensuring your content remains 100% private and secure. It updates in real-time as you type.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- VIEW 3: SAMPLE BLOG ARTICLE & SEO LAYOUT   -->
+        <!-- ========================================== -->
+        <div id="article-view" class="page-view">
+            <!-- Article Header -->
+            <div class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 pt-8 pb-12">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <!-- Breadcrumbs -->
+                    <nav class="flex justify-center text-sm text-slate-500 dark:text-slate-400 mb-6" aria-label="Breadcrumb">
+                        <ol class="inline-flex items-center space-x-2">
+                            <li><a href="#" onclick="navigateTo('home-view')" class="hover:text-primary-600">Home</a></li>
+                            <li><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+                            <li><a href="#" class="hover:text-primary-600">Blog</a></li>
+                            <li><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+                            <li class="text-slate-800 dark:text-slate-200">SEO Tutorials</li>
+                        </ol>
+                    </nav>
+
+                    <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white leading-tight mb-6">
+                        How to Use AI for Advanced SEO Keyword Research in 2024
+                    </h1>
+                    
+                    <div class="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 dark:text-slate-400">
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center overflow-hidden">
+                                <i class="fa-solid fa-user text-slate-400"></i>
+                            </div>
+                            <span class="font-medium text-slate-900 dark:text-white">Admin</span>
+                        </div>
+                        <span class="hidden sm:inline">•</span>
+                        <span><i class="fa-regular fa-calendar mr-1"></i> Updated Oct 24, 2023</span>
+                        <span class="hidden sm:inline">•</span>
+                        <span><i class="fa-regular fa-clock mr-1"></i> 8 min read</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col lg:flex-row gap-10">
+                
+                <!-- Left Sidebar (Social Share & TOC) -->
+                <aside class="hidden lg:block w-64 flex-shrink-0">
+                    <div class="sticky top-28 space-y-8">
+                        <!-- Social Share -->
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Share</h4>
+                            <div class="flex flex-col gap-2">
+                                <button class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-blue-50 text-slate-600 hover:text-blue-600 transition-colors dark:hover:bg-slate-800 dark:text-slate-400">
+                                    <i class="fa-brands fa-twitter w-4 text-center"></i> Twitter
+                                </button>
+                                <button class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-blue-50 text-slate-600 hover:text-blue-800 transition-colors dark:hover:bg-slate-800 dark:text-slate-400">
+                                    <i class="fa-brands fa-linkedin-in w-4 text-center"></i> LinkedIn
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Table of Contents -->
+                        <div class="bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm">
+                            <h4 class="font-heading font-bold text-slate-900 dark:text-white mb-3">Table of Contents</h4>
+                            <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                                <li><a href="#intro" class="hover:text-primary-600 block py-1 border-l-2 border-transparent hover:border-primary-600 pl-3">Introduction</a></li>
+                                <li><a href="#prompting" class="hover:text-primary-600 block py-1 border-l-2 border-transparent hover:border-primary-600 pl-3">The Seed Keyword Prompt</a></li>
+                                <li><a href="#clustering" class="hover:text-primary-600 block py-1 border-l-2 border-transparent hover:border-primary-600 pl-3">Clustering Topics with AI</a></li>
+                                <li><a href="#intent" class="hover:text-primary-600 block py-1 border-l-2 border-transparent hover:border-primary-600 pl-3">Analyzing Search Intent</a></li>
+                                <li><a href="#faq" class="hover:text-primary-600 block py-1 border-l-2 border-transparent hover:border-primary-600 pl-3">FAQs</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main Article Body -->
+                <article class="flex-grow max-w-3xl" id="article-content">
+                    
+                    <!-- AdSense Top of Content -->
+                    <div class="ad-placeholder h-[250px] w-full mb-8">
+                        In-Article Ad Placement
+                    </div>
+
+                    <div class="prose prose-lg dark:prose-invert prose-indigo max-w-none font-sans text-slate-700 dark:text-slate-300 leading-loose">
+                        
+                        <p class="lead text-xl text-slate-600 dark:text-slate-400 mb-8" id="intro">
+                            Keyword research is the foundation of any successful SEO strategy. But spending hours staring at Ahrefs or SEMrush spreadsheets can be exhausting. Enter Artificial Intelligence.
+                        </p>
+
+                        <p>In this guide, we will show you exactly how to use tools like ChatGPT (GPT-4) and Claude to brainstorm, cluster, and refine keyword lists faster than ever before. While AI doesn't replace search volume data, it acts as a massive accelerator for ideation.</p>
+
+                        <h2 id="prompting" class="font-heading text-2xl font-bold text-slate-900 dark:text-white mt-10 mb-4">1. The "Seed to Long-Tail" Prompt Strategy</h2>
+                        
+                        <p>The biggest mistake SEOs make with ChatGPT is asking broad questions like "give me keywords about dog food." The output is usually generic and highly competitive.</p>
+
+                        <p>Instead, use a structured prompt that assigns a role and defines parameters:</p>
+
+                        <!-- Code block / Prompt block -->
+                        <div class="bg-slate-800 text-slate-200 p-5 rounded-xl my-6 font-mono text-sm shadow-inner relative group">
+                            <button class="absolute top-3 right-3 text-slate-400 hover:text-white bg-slate-700 p-1.5 rounded opacity-0 group-hover:opacity-100 transition-opacity" onclick="alert('Prompt copied!')"><i class="fa-regular fa-copy"></i></button>
+                            "Act as an expert SEO strategist. My niche is [NICHE]. My target audience is [AUDIENCE]. Generate a list of 20 long-tail keyword questions (informational intent) that a beginner in this niche would ask, but aren't easily answered by a simple Google search. Format as a table."
+                        </div>
+
+                        <!-- AdSense Middle of Content -->
+                        <div class="ad-placeholder h-[100px] w-full my-10">
+                            Native Article Ad
+                        </div>
+
+                        <h2 id="clustering" class="font-heading text-2xl font-bold text-slate-900 dark:text-white mt-10 mb-4">2. Clustering Topics for Topic Clusters</h2>
+                        
+                        <p>Once you have a list of keywords exported from a traditional tool, you need to group them into articles. AI is incredibly good at semantic clustering.</p>
+                        
+                        <p>Paste your list of 100 keywords into Claude (which handles large text well) and ask:</p>
+                        
+                        <blockquote class="border-l-4 border-primary-500 pl-4 py-1 text-slate-700 dark:text-slate-300 italic bg-slate-50 dark:bg-slate-800/50 my-6 rounded-r-lg">
+                            "Group the following keywords into semantic clusters. For each cluster, suggest a single H1 title for a pillar page, and list the keywords that belong under it."
+                        </blockquote>
+
+                        <!-- Comparison Table -->
+                        <div class="overflow-x-auto my-8">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-100 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
+                                        <th class="p-4 font-bold text-slate-900 dark:text-white rounded-tl-lg">Task</th>
+                                        <th class="p-4 font-bold text-slate-900 dark:text-white">ChatGPT (GPT-4)</th>
+                                        <th class="p-4 font-bold text-slate-900 dark:text-white rounded-tr-lg">Claude 3</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-slate-200 dark:border-slate-700">
+                                        <td class="p-4">Brainstorming</td>
+                                        <td class="p-4 text-green-600 font-medium">Excellent</td>
+                                        <td class="p-4 text-green-600 font-medium">Excellent</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/20">
+                                        <td class="p-4">Large List Clustering</td>
+                                        <td class="p-4">Good</td>
+                                        <td class="p-4 text-green-600 font-medium">Superior (larger context)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-4">Search Intent Analysis</td>
+                                        <td class="p-4 text-green-600 font-medium">Very Good</td>
+                                        <td class="p-4">Good</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h2 id="faq" class="font-heading text-2xl font-bold text-slate-900 dark:text-white mt-10 mb-4">Frequently Asked Questions</h2>
+                        
+                        <!-- FAQ Schema implementation visually -->
+                        <div class="space-y-4 my-6">
+                            <details class="group bg-slate-50 dark:bg-slate-800/50 rounded-lg p-4 cursor-pointer">
+                                <summary class="font-bold text-slate-900 dark:text-white list-none flex justify-between items-center">
+                                    Can AI check keyword search volume?
+                                    <i class="fa-solid fa-plus group-open:rotate-45 transition-transform text-slate-400"></i>
+                                </summary>
+                                <p class="mt-4 text-slate-600 dark:text-slate-400 text-sm">No, standard LLMs like ChatGPT do not have access to live Google search volume data. They estimate based on training data. You must validate ideas with tools like Ahrefs, SEMrush, or Google Keyword Planner.</p>
+                            </details>
+                            <details class="group bg-slate-50 dark:bg-slate-800/50 rounded-lg p-4 cursor-pointer">
+                                <summary class="font-bold text-slate-900 dark:text-white list-none flex justify-between items-center">
+                                    Will Google penalize AI-generated content?
+                                    <i class="fa-solid fa-plus group-open:rotate-45 transition-transform text-slate-400"></i>
+                                </summary>
+                                <p class="mt-4 text-slate-600 dark:text-slate-400 text-sm">Google's official stance is that they reward high-quality content however it is produced. However, unedited, generic AI content is usually classified as spam. Use AI for research and outlines, but add human expertise and editing.</p>
+                            </details>
+                        </div>
+
+                    </div>
+
+                    <!-- Author Bio -->
+                    <div class="mt-12 p-6 bg-slate-50 dark:bg-slate-800 rounded-2xl flex items-start gap-4 border border-slate-100 dark:border-slate-700">
+                        <div class="w-16 h-16 rounded-full bg-primary-100 dark:bg-primary-900 flex items-center justify-center text-primary-600 dark:text-primary-400 font-bold text-xl flex-shrink-0">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 dark:text-white">Written by Admin</h4>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">SEO Specialist and web developer passionate about automating workflows with artificial intelligence.</p>
+                        </div>
+                    </div>
+
+                    <!-- Related Posts -->
+                    <div class="mt-12 border-t border-slate-200 dark:border-slate-800 pt-8">
+                        <h3 class="font-heading font-bold text-2xl text-slate-900 dark:text-white mb-6">Related Articles</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md cursor-pointer">
+                                <h4 class="font-bold text-slate-900 dark:text-white mb-2">10 Best ChatGPT Prompts for Copywriters</h4>
+                                <p class="text-sm text-slate-500">Boost your conversion rates with these proven AI prompts.</p>
+                            </div>
+                            <div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 hover:shadow-md cursor-pointer">
+                                <h4 class="font-bold text-slate-900 dark:text-white mb-2">AI Image Generation: Midjourney vs DALL-E 3</h4>
+                                <p class="text-sm text-slate-500">Which tool produces the best assets for your blog?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- Right Sidebar (Ads & Sticky widgets) -->
+                <aside class="hidden xl:block w-72 flex-shrink-0">
+                    <div class="sticky top-28 space-y-6">
+                        <!-- Sidebar Ad -->
+                        <div class="ad-placeholder h-[600px] w-[300px]">
+                            Sidebar Ad (300x600)
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 pt-16 pb-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+                
+                <!-- Brand Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-600 to-secondary-600 flex items-center justify-center text-white font-heading font-bold mr-2">T</div>
+                        <span class="font-heading font-bold text-xl text-slate-900 dark:text-white">ToolVerse AI</span>
+                    </div>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 max-w-sm">
+                        The premium directory for artificial intelligence tools, software reviews, and free online developer utilities. Built for the modern web.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-primary-600 transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-primary-600 transition-colors"><i class="fa-brands fa-github text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-primary-600 transition-colors"><i class="fa-brands fa-discord text-xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links Column 1 -->
+                <div>
+                    <h3 class="font-bold text-slate-900 dark:text-white mb-4">Categories</h3>
+                    <ul class="space-y-3 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Best AI Tools</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">ChatGPT Prompts</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">AI for Business</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Image Generators</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Productivity Apps</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links Column 2 -->
+                <div>
+                    <h3 class="font-bold text-slate-900 dark:text-white mb-4">Free Tools</h3>
+                    <ul class="space-y-3 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a href="#" onclick="navigateTo('tool-view')" class="hover:text-primary-600 dark:hover:text-primary-400">Word Counter</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Password Generator</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">QR Code Creator</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">JSON Formatter</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Base64 Encoder</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links Column 3 -->
+                <div>
+                    <h3 class="font-bold text-slate-900 dark:text-white mb-4">Legal & About</h3>
+                    <ul class="space-y-3 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Contact</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-primary-600 dark:hover:text-primary-400">Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">© 2024 ToolVerse AI. All rights reserved.</p>
+                <div class="text-xs text-slate-400 flex gap-4">
+                    <span>Performance optimized</span>
+                    <span>SEO friendly</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript functionality -->
+    <script>
+        // --- 1. Theme Toggle (Dark Mode) ---
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const html = document.documentElement;
+
+        // Check local storage or system preference on load
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        } else {
+            html.classList.remove('dark');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                localStorage.setItem('color-theme', 'dark');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                localStorage.setItem('color-theme', 'light');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            }
+        });
+
+        // --- 2. Mobile Menu Toggle ---
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // --- 3. View Navigation Logic (Simulating SPA) ---
+        function navigateTo(viewId) {
+            // Hide all views
+            document.querySelectorAll('.page-view').forEach(view => {
+                view.classList.remove('active');
+                setTimeout(() => { view.style.display = 'none'; }, 300); // Wait for fade out
+            });
+
+            // Close mobile menu if open
+            mobileMenu.classList.add('hidden');
+
+            // Show selected view
+            const selectedView = document.getElementById(viewId);
+            setTimeout(() => {
+                selectedView.style.display = 'block';
+                // Trigger reflow
+                void selectedView.offsetWidth;
+                selectedView.classList.add('active');
+                window.scrollTo(0, 0); // Scroll to top
+                
+                // Toggle Reading Progress Bar visibility
+                const progressBar = document.getElementById('reading-progress');
+                if(viewId === 'article-view') {
+                    progressBar.classList.remove('hidden');
+                } else {
+                    progressBar.classList.add('hidden');
+                }
+            }, 300);
+        }
+
+        // --- 4. Tool Logic (Word Counter) ---
+        const textInput = document.getElementById('text-input');
+        if(textInput) {
+            textInput.addEventListener('input', updateCounter);
+        }
+
+        function updateCounter() {
+            const text = textInput.value;
+            
+            // Words
+            const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+            document.getElementById('stat-words').innerText = words;
+
+            // Characters
+            const chars = text.length;
+            document.getElementById('stat-chars').innerText = chars;
+
+            // Characters without spaces
+            const charsNoSpace = text.replace(/\s/g, '').length;
+            document.getElementById('stat-chars-nospace').innerText = charsNoSpace + ' without spaces';
+
+            // Sentences
+            const sentences = text.trim() ? text.split(/[.!?]+/).filter(Boolean).length : 0;
+            document.getElementById('stat-sentences').innerText = sentences;
+
+            // Paragraphs
+            const paragraphs = text.trim() ? text.split(/\n+/).filter(Boolean).length : 0;
+            document.getElementById('stat-paragraphs').innerText = paragraphs;
+
+            // Reading Time (Avg 200 words per min)
+            const readingTimeMin = Math.max(1, Math.ceil(words / 200));
+            document.getElementById('stat-reading-time').innerText = words > 0 ? `~${readingTimeMin} min` : '0 min';
+        }
+
+        function copyText() {
+            if(textInput.value) {
+                navigator.clipboard.writeText(textInput.value).then(() => {
+                    alert("Text copied to clipboard!");
+                });
+            }
+        }
+
+        // --- 5. Reading Progress Bar ---
+        window.addEventListener('scroll', () => {
+            const articleContent = document.getElementById('article-content');
+            const progressBar = document.getElementById('reading-progress');
+            
+            if (articleContent && !progressBar.classList.contains('hidden') && document.getElementById('article-view').classList.contains('active')) {
+                // Calculate scroll distance within the article content specifically
+                const contentRect = articleContent.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                // Distance from top of content to top of viewport
+                const contentTop = contentRect.top; 
+                const contentHeight = contentRect.height;
+                
+                if (contentTop < windowHeight && contentTop > -contentHeight) {
+                    // We are looking at the article
+                    let scrollPercentage = 0;
+                    if(contentTop < 0) {
+                        scrollPercentage = (Math.abs(contentTop) / (contentHeight - windowHeight)) * 100;
+                    }
+                    // Cap at 100
+                    scrollPercentage = Math.min(100, Math.max(0, scrollPercentage));
+                    progressBar.style.width = scrollPercentage + '%';
+                } else if (contentTop <= -contentHeight) {
+                     progressBar.style.width = '100%';
+                } else {
+                     progressBar.style.width = '0%';
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
